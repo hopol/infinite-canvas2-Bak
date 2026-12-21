@@ -1,5 +1,5 @@
-commit=610c545ba5e4258b06844a9a102d89169fd5c0b0
-timestamp=2026-12-16T12:56:56Z
+commit=7db82413a275773e621d3dffc614894e7a1a6b20
+timestamp=2026-12-21T08:00:13Z
 upstream_url=https://github.com/tigerowo/infinite-canvas
 upstream_branch=main
-source_ref=v0.8.6-3-g610c545
+source_ref=v0.8.6-5-g7db8241
